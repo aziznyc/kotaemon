@@ -3,6 +3,10 @@
 Quick and easy AI components to build Kotaemon - applicable in client
 project.
 
+## Documentation
+
+https://docs.promptui.dm.cinnamon.is
+
 ## Install
 
 ```shell
@@ -22,7 +26,7 @@ pip install kotaemon@git+ssh://git@github.com/Cinnamon/kotaemon.git
 
 - Clone the repo
 
-  ```shel
+  ```shell
   git clone git@github.com:Cinnamon/kotaemon.git
   cd kotaemon
   ```
